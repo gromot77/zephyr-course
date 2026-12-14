@@ -1,0 +1,6 @@
+# Copyright 2024 NXP
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_LUK_BOARD_L5T1
+	select SOC_MCXN947_CPU0 if BOARD_LUK_BOARD_L5T1_MCXN947_CPU0
+	select SOC_PART_NUMBER_MCXN947VDF

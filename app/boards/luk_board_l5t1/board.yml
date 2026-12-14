@@ -1,0 +1,6 @@
+board:
+  name: luk_board_l5t1
+  full_name: luk_board_lecture5_task1__based_on_FRDM-MCXN947
+  vendor: nxp
+  socs:
+  - name: mcxn947
