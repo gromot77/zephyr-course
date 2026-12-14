@@ -1,0 +1,8 @@
+board:
+  name: my_board
+  full_name: My Board From Scrach
+  vendor: LUK
+  socs:
+  - name: mcxn947
+
+
