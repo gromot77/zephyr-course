@@ -13,3 +13,4 @@ endif # APP_HEARTBEAT
 
 
 source "Kconfig.zephyr"
+rsource "drivers/our_driver/Kconfig"
